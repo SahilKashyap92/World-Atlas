@@ -1,0 +1,17 @@
+[
+    {
+        "icon":"MdPlace",
+        "title":"Find Us",
+        "details":"Sitapur, Uttar Pradesh"
+    },
+    {
+        "icon":"IoCallSharp",
+        "title":"Call Us",
+        "details":"9621707292"
+    },
+    {
+        "icon":"TbMailPlus",
+        "title":"Mail Us",
+        "details":"sahil.maholi@gmail.com"
+    }
+]

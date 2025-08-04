@@ -1,0 +1,58 @@
+[
+  {
+    "id": 1,
+    "countryName": "Japan",
+    "capital": "Tokyo",
+    "population": 125800000,
+    "interestingFact": "Japan consists of over 6,800 islands."
+  },
+  {
+    "id": 2,
+    "countryName": "Brazil",
+    "capital": "Brasília",
+    "population": 203000000,
+    "interestingFact": "The Amazon Rainforest, the largest in the world, is mostly in Brazil."
+  },
+  {
+    "id": 3,
+    "countryName": "Canada",
+    "capital": "Ottawa",
+    "population": 39000000,
+    "interestingFact": "Canada has the longest coastline of any country in the world."
+  },
+  {
+    "id": 4,
+    "countryName": "Egypt",
+    "capital": "Cairo",
+    "population": 110000000,
+    "interestingFact": "Egypt is home to the only remaining Wonder of the Ancient World — the Great Pyramid of Giza."
+  },
+  {
+    "id": 5,
+    "countryName": "Australia",
+    "capital": "Canberra",
+    "population": 26700000,
+    "interestingFact": "Australia is the only continent covered by a single country."
+  },
+  {
+    "id": 6,
+    "countryName": "Switzerland",
+    "capital": "Bern",
+    "population": 8800000,
+    "interestingFact": "Switzerland has four national languages: German, French, Italian, and Romansh."
+  },
+  {
+    "id": 7,
+    "countryName": "India",
+    "capital": "New Delhi",
+    "population": 1410000000,
+    "interestingFact": "India is the world's largest democracy and has over 22 officially recognized languages."
+  },
+  {
+    "id": 8,
+    "countryName": "Norway",
+    "capital": "Oslo",
+    "population": 5500000,
+    "interestingFact": "Norway is known for its stunning fjords and ranks consistently high in global happiness and quality of life indexes."
+  }
+]
